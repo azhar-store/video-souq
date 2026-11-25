@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>السلة | سوق الفيديو</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="index.html">سوق الفيديو</a>
+        <a class="cart-link" href="index.html" aria-label="العودة للفيديوهات">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M15 18 9 12l6-6" />
+          </svg>
+        </a>
+      </header>
+
+      <main class="page">
+        <h1 class="page-title">سلتك</h1>
+        <div id="empty" class="empty" hidden>
+          السلة فارغة الآن.
+          <br />
+          <a href="index.html">ارجع لمشاهدة المنتجات</a>
+        </div>
+        <section id="cart-list" class="cart-list" aria-label="منتجات السلة"></section>
+        <section id="summary" class="summary" hidden>
+          <div class="summary-row">
+            <span>الإجمالي</span>
+            <strong id="total">0 ر.س</strong>
+          </div>
+          <button id="checkout" class="checkout" type="button">إتمام الطلب (تجريبي)</button>
+          <p class="hint">هذا عرض تجريبي. لا يوجد دفع حقيقي ولا تُحفظ بيانات بطاقة.</p>
+        </section>
+      </main>
+    </div>
+
+    <dialog id="done-dialog">
+      <h2>تم الطلب تجريبيًا</h2>
+      <p>شكرًا لك. لم يُخصم أي مبلغ. هذه تجربة فقط.</p>
+      <button id="close-dialog" type="button">العودة للفيديوهات</button>
+    </dialog>
+
+    <script src="js/cart.js"></script>
+    <script src="js/cart-page.js"></script>
+  </body>
+</html>

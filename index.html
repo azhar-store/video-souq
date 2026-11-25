@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>سوق الفيديو</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <h1 class="brand">سوق الفيديو</h1>
+        <a class="cart-link" href="cart.html" aria-label="فتح السلة">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 7h15l-1.5 9h-12z" />
+            <path d="M6 7 5 4H2" />
+            <circle cx="9" cy="20" r="1.4" fill="#fff" stroke="none" />
+            <circle cx="18" cy="20" r="1.4" fill="#fff" stroke="none" />
+          </svg>
+          <span class="badge" data-cart-count hidden>0</span>
+        </a>
+      </header>
+
+      <main id="feed" class="feed" aria-label="فيديوهات المنتجات"></main>
+      <div id="toast" class="toast" role="status"></div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/feed.js"></script>
+  </body>
+</html>
