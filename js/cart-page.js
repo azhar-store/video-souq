@@ -17,7 +17,6 @@
       return;
     }
 
-    س
     empty.hidden = true;
     summary.hidden = false;
     totalEl.textContent = window.Cart.formatMoney(window.Cart.total());
