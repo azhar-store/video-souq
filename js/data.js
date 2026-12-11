@@ -5,7 +5,7 @@ window.PRODUCTS = [
     store: "بوتيك نورة",
     price: 189,
     poster: "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=900&q=80",
-    video: "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4",
+    video: "/videos/p1.mp4",
   },
   {
     id: "p2",
@@ -13,7 +13,7 @@ window.PRODUCTS = [
     store: "ستيب ستور",
     price: 249,
     poster: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80",
-    video: "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+    video: "/videos/p2.mp4",
   },
   {
     id: "p3",
@@ -21,7 +21,7 @@ window.PRODUCTS = [
     store: "عطور الياسمين",
     price: 320,
     poster: "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=80",
-    video: "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+    video: "/videos/p3.mp4",
   },
   {
     id: "p4",
@@ -29,7 +29,7 @@ window.PRODUCTS = [
     store: "لمسة",
     price: 275,
     poster: "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80",
-    video: "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
+    video: "/videos/p4.mp4",
   },
   {
     id: "p5",
@@ -37,6 +37,6 @@ window.PRODUCTS = [
     store: "لمعة",
     price: 95,
     poster: "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=900&q=80",
-    video: "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
+    video: "/videos/p5.mp4",
   },
 ];
